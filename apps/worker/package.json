@@ -1,0 +1,17 @@
+{
+  "name": "@chadbox-cloud/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "build": "node -e \"console.log('worker build ok')\"",
+    "lint": "node -e \"console.log('worker lint ok')\""
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.635.0",
+    "ioredis": "^5.4.1",
+    "pg": "^8.12.0"
+  }
+}

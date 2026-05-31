@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.local
+*.log
+coverage/
+.next/
+dist/
+.DS_Store
+apps/dashboard/node_modules/
+apps/dashboard/.next/

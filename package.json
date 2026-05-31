@@ -1,0 +1,14 @@
+{
+  "name": "chadbox_cloud",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "npm run lint -w apps/gateway && npm run lint -w apps/dashboard",
+    "test": "npm run test -w apps/gateway",
+    "build": "npm run build -w apps/gateway && npm run build -w apps/worker && npm run build -w apps/dashboard"
+  }
+}
